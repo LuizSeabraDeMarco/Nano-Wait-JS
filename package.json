@@ -1,0 +1,23 @@
+{
+  "name": "nano-wait-js",
+  "version": "1.0.1",
+  "description": "Adaptive wait engine for Node.js inspired by NanoWait Python",
+  "main": "nano-wait.js",
+  "bin": {
+    "nano-wait": "./nano-wait.js"
+  },
+  "scripts": {
+    "test": "node teste.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LuizSeabraDeMarco/Nano-Wait-JS.git"
+  },
+  "keywords": ["nano-wait", "adaptive wait", "automation", "rpa", "smart wait"],
+  "author": "Luiz Seabra",
+  "license": "MIT",
+  "dependencies": {
+    "node-wifi": "^2.0.15"
+  },
+  "type": "commonjs"
+}
